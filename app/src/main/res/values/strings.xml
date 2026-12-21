@@ -1,3 +1,12 @@
 <resources>
-    <string name="app_name">Homework-17-Kotlin-Panchenko-ES</string>
+    <string name="app_name">Киногид</string>
+
+    <string name="menu_filters">Подборки</string>
+    <string name="menu_movies">Фильмы</string>
+    <string name="menu_details">О фильме</string>
+
+    <string name="filters_title">Подборки фильмов</string>
+    <string name="movies_title">Список фильмов</string>
+    <string name="details_title">Информация о фильме</string>
+    <string name="details_placeholder">Выберите фильм в списке</string>
 </resources>
