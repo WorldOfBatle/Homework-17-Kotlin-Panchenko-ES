@@ -39,7 +39,7 @@ class MainActivity : AppCompatActivity() {
         }
 
         val navHostFragment = supportFragmentManager
-            .findFragmentById(R.id.nav_host_fragment) as NavHostFragment
+            .findFragmentById(R.id.navHostFragment) as NavHostFragment
 
         binding.bottomNavigation.setupWithNavController(navHostFragment.navController)
     }
