@@ -2,4 +2,6 @@
     <dimen name="zero_size">0dp</dimen>
     <dimen name="screen_padding">16dp</dimen>
     <dimen name="title_text_size">24sp</dimen>
+    <dimen name="poster_size_small">96dp</dimen>
+    <dimen name="poster_size_large">200dp</dimen>
 </resources>

@@ -8,5 +8,7 @@
     <string name="filters_title">Подборки фильмов</string>
     <string name="movies_title">Список фильмов</string>
     <string name="details_title">Информация о фильме</string>
-    <string name="details_placeholder">Выберите фильм в списке</string>
+    <string name="details_placeholder">Нажмите на постер, чтобы раскрыть описание</string>
+    <string name="details_description">Здесь будет подробное описание фильма: сюжет, жанр, год выпуска и рейтинг.</string>
+    <string name="details_poster_description">Постер фильма</string>
 </resources>
